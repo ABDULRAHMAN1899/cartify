@@ -47,17 +47,4 @@ npm install
 npm run dev
 ```
 
-## Notes
 
-This started from a PERN e-commerce template that used Clerk (auth), Polar
-(payments), Stream (chat/video), ImageKit (image hosting), and Sentry
-(monitoring). Those were replaced with:
-
-- Custom JWT auth (`backend/src/lib/auth.ts`, `middleware/auth.ts`,
-  `controllers/authController.ts`)
-- Direct order creation on checkout instead of a hosted payment redirect
-  (`backend/src/controllers/checkoutController.ts`)
-- Product images are plain URLs — no upload pipeline
-
-Product listing pagination/search and the order status workflow were added
-on top of the base CRUD.
